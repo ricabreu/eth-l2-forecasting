@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Replication code: Closely linked, yet unpredictable: the dynamics of Layer 1 and Layer 2 tokens and the limitations of hybrid forecasting using deep learning in the Ethereum ecosystem"
+type: software
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-16"
+authors:
+  - family-names: Abreu
+    given-names: Ricardo
+    orcid: "https://orcid.org/0000-0001-9952-2404"
+  - family-names: Ramos
+    given-names: "Maria do Rosário"
+keywords:
+  - Ethereum
+  - Layer 2 tokens
+  - connectedness
+  - forecast evaluation
+  - ARIMA-LSTM
